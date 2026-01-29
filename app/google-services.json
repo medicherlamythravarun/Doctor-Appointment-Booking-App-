@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "530162465937",
+    "project_id": "docapp-b2313",
+    "storage_bucket": "docapp-b2313.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:530162465937:android:574a6711772135d82f5330",
+        "android_client_info": {
+          "package_name": "com.example.docapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCnxlDvq92N1cZooqTmf6WjaETrvFoFmdY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
